@@ -1,0 +1,181 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mental Wellness & Relief Space</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(to bottom, #c8f7c5, #e8fff1);
+      color: #2f4f2f;
+      text-align: center;
+    }
+
+    header {
+      background: linear-gradient(to right, #2e8b57, #3cb371);
+      color: white;
+      padding: 30px 15px;
+    }
+
+    section {
+      background: rgba(255, 255, 255, 0.9);
+      margin: 20px auto;
+      padding: 20px;
+      max-width: 800px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #2e8b57;
+    }
+
+    ul {
+      text-align: left;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    button {
+      padding: 10px 25px;
+      font-size: 16px;
+      background: #2e8b57;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background: #256b45;
+    }
+
+    .relax-box {
+      width: 120px;
+      height: 120px;
+      margin: 20px auto;
+      background: #98fb98;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+
+    .relax-box:hover {
+      transform: scale(1.1);
+    }
+
+    footer {
+      background: #2e8b57;
+      color: white;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 15px;
+    }
+
+    footer a {
+      color: #e0ffe0;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>🌿 Mental Wellness & Relief Space 🌿</h1>
+  <p>Breathe. Relax. Heal.</p>
+</header>
+
+<section>
+  <h2>🧠 Mental Health Awareness</h2>
+  <ul>
+    <li>Mental health is as important as physical health</li>
+    <li>Stress is normal – managing it is the key</li>
+    <li>Talking about feelings reduces emotional burden</li>
+    <li>Taking breaks improves productivity and mood</li>
+    <li>Seeking help is a sign of strength</li>
+    <li>Self-care is not selfish</li>
+  </ul>
+</section>
+
+<section>
+  <h2>🫁 Guided Breathing Exercise</h2>
+  <p id="breath">Click start and follow the steps</p>
+  <button onclick="breathing()">Start Breathing</button>
+</section>
+
+<section>
+  <h2>🧘 Grounding Exercise (5-4-3-2-1)</h2>
+  <p>
+    5 things you see 👀<br>
+    4 things you feel ✋<br>
+    3 things you hear 👂<br>
+    2 things you smell 👃<br>
+    1 thing you taste 👅
+  </p>
+</section>
+
+<section>
+  <h2>💪 Muscle Relaxation Activity</h2>
+  <p id="muscle">Click to relax your muscles</p>
+  <button onclick="muscleRelax()">Relax Now</button>
+</section>
+
+<section>
+  <h2>🎯 Stress Release Box</h2>
+  <p>Click the box whenever you feel stressed</p>
+  <div class="relax-box" onclick="changeBoxColor()"></div>
+</section>
+
+<section>
+  <h2>🌈 Positive Thought Generator</h2>
+  <p id="thought">Click for a calming thought</p>
+  <button onclick="positiveThought()">New Thought</button>
+</section>
+
+<footer>
+  <p>
+    Created by <strong>Sandhya A</strong><br>
+    📧 <a href="mailto:sandhya8333@gmail.com">sandhya8333@gmail.com</a><br>
+    Made with 💚 for mental health awareness
+  </p>
+</footer>
+
+<script>
+  function breathing() {
+    const text = document.getElementById("breath");
+    text.innerHTML = "Inhale deeply...";
+    setTimeout(() => text.innerHTML = "Hold your breath...", 4000);
+    setTimeout(() => text.innerHTML = "Exhale slowly...", 8000);
+    setTimeout(() => text.innerHTML = "You are calm 😌", 12000);
+  }
+
+  function muscleRelax() {
+    document.getElementById("muscle").innerHTML =
+      "Tense... Release... Feel the calm 😌";
+  }
+
+  function changeBoxColor() {
+    const colors = ["#98fb98", "#90ee90", "#8fbc8f", "#66cdaa", "#b0e57c"];
+    document.querySelector(".relax-box").style.background =
+      colors[Math.floor(Math.random() * colors.length)];
+  }
+
+  function positiveThought() {
+    const thoughts = [
+      "You are doing your best 🌱",
+      "This moment will pass 🌈",
+      "You deserve peace 💚",
+      "Slow down, you are safe 🕊️",
+      "Your mental health matters 🌿"
+    ];
+    document.getElementById("thought").innerHTML =
+      thoughts[Math.floor(Math.random() * thoughts.length)];
+  }
+</script>
+
+</body>
+</html>
